@@ -1,15 +1,8 @@
 # Glyra: Neon Color Puzzle — Terms of Use / Kullanım Şartları
 
-**Effective date / Yürürlük tarihi:** `[INSERT LAUNCH DATE]`
-**Last updated / Son güncelleme:** `[INSERT DATE]`
+**Effective date / Yürürlük tarihi:** `2026-07-12`
+**Last updated / Son güncelleme:** `2026-07-12`
 **Version / Sürüm:** 1.0
-**Source agent:** Legal Compliance Checker (D-15, Pillar 1)
-**Cross-references:**
-- `project-docs/privacy-policy-template.md` (companion privacy doc)
-- `project-docs/compliance-brief.md` (regulatory background)
-- `project-docs/manual-user-tasks-pillar1-commerce.md` (hosting playbook)
-
-> **Hosting note:** Host alongside the Privacy Policy on the same domain (e.g. GitHub Pages `/terms` route). Both languages on the same page with `#en` / `#tr` anchors. App Store Connect will accept either an EULA URL pointing here or rely on Apple's Standard EULA — but if you publish your own Terms, this URL must also be linked from the in-app Settings → Terms of Use row.
 
 ---
 
@@ -17,7 +10,7 @@
 
 # Glyra Terms of Use
 
-**Effective date:** `[INSERT LAUNCH DATE]`
+**Effective date:** `2026-07-12`
 
 These Terms of Use ("Terms") govern your use of Glyra, a single-player puzzle game distributed via the Apple App Store and Google Play Store ("the App"). The App is published by an independent solo developer studio based in Istanbul, Türkiye ("we," "us," "our"). By downloading, installing, or using the App you agree to these Terms. If you do not agree, do not use the App.
 
@@ -86,7 +79,7 @@ General support: **aktugyetikcan@icloud.com**
 
 # Glyra Kullanım Şartları
 
-**Yürürlük tarihi:** `[YAYIN TARİHİNİ EKLEYİN]`
+**Yürürlük tarihi:** `2026-07-12`
 
 Bu Kullanım Şartları ("Şartlar"), Apple App Store ve Google Play Store üzerinden dağıtılan tek oyunculu bir bulmaca oyunu olan Glyra ("Uygulama") kullanımınızı düzenler. Uygulama, İstanbul merkezli bağımsız bir tek geliştirici stüdyosu ("biz") tarafından yayınlanmaktadır. Uygulamayı indirerek, yükleyerek veya kullanarak bu Şartları kabul etmiş olursunuz. Kabul etmiyorsanız Uygulamayı kullanmayın.
 

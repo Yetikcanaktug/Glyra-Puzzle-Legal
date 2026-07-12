@@ -1,16 +1,8 @@
 # Glyra: Neon Color Puzzle — Privacy Policy / Gizlilik Politikası
 
-**Effective date / Yürürlük tarihi:** `[INSERT LAUNCH DATE — e.g. 2026-06-15]`
-**Last updated / Son güncelleme:** `[INSERT DATE]`
+**Effective date / Yürürlük tarihi:** `2026-07-12`
+**Last updated / Son güncelleme:** `2026-07-12`
 **Version / Sürüm:** 1.0
-**Source agent:** Legal Compliance Checker (D-15, Pillar 1)
-**Cross-references:**
-- `project-docs/compliance-brief.md` (regulatory research)
-- `project-docs/terms-of-use-template.md` (companion legal doc)
-- `project-docs/app-store-privacy-nutrition-label.md` (App Store Connect submission spec)
-- `project-docs/manual-user-tasks-pillar1-commerce.md` (hosting + deployment playbook)
-
-> **Hosting note:** This document is a deployment-ready bilingual privacy policy. Host it as a single public web page (GitHub Pages, Notion, or iubenda) so that App Store Connect, Google Play Console, and the in-app Settings → Privacy Policy link can all reference one canonical URL. Keep both languages in the same page (anchor links `#en` and `#tr`) so reviewers can verify both translations.
 
 ---
 
@@ -18,8 +10,8 @@
 
 # Glyra Privacy Policy
 
-**Effective date:** `[INSERT LAUNCH DATE]`
-**Last updated:** `[INSERT DATE]`
+**Effective date:** `2026-07-12`
+**Last updated:** `2026-07-12`
 
 ## 1. Who We Are
 
@@ -107,8 +99,8 @@ You also have the right to lodge a complaint with your local data protection aut
 
 # Glyra Gizlilik Politikası
 
-**Yürürlük tarihi:** `[YAYIN TARİHİNİ EKLEYİN]`
-**Son güncelleme:** `[TARİHİ EKLEYİN]`
+**Yürürlük tarihi:** `2026-07-12`
+**Son güncelleme:** `2026-07-12`
 
 ## 1. Biz Kimiz
 
