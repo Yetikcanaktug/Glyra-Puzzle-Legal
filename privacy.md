@@ -1,8 +1,8 @@
 # Glyra: Neon Color Puzzle — Privacy Policy / Gizlilik Politikası
 
 **Effective date / Yürürlük tarihi:** `2026-07-12`
-**Last updated / Son güncelleme:** `2026-07-12`
-**Version / Sürüm:** 1.0
+**Last updated / Son güncelleme:** `2026-08-02`
+**Version / Sürüm:** 1.1
 
 ---
 
@@ -29,9 +29,9 @@ We respect your privacy and have designed Glyra to collect the minimum data nece
 
 This data lives only on your device and is removed when you delete the app.
 
-**(b) Advertising Identifier (IDFA) — only with your permission.** After you complete puzzle 11, iOS will display Apple's App Tracking Transparency (ATT) prompt. If — and only if — you tap **Allow**, our advertising partner Google AdMob may use your IDFA to deliver personalized ads, cap frequency, and detect fraud. If you tap **Ask App Not to Track**, AdMob serves non-personalized contextual ads instead.
+**(b) Advertising Identifier (IDFA) — only with your permission.** After you complete puzzle 50 (entering the Ember pack, just before ads can first appear), iOS will display Apple's App Tracking Transparency (ATT) prompt. If — and only if — you tap **Allow**, our advertising partner Google AdMob may use your IDFA to deliver personalized ads, cap frequency, and detect fraud. If you tap **Ask App Not to Track**, AdMob serves non-personalized contextual ads instead.
 
-**(c) AdMob third-party data.** When ads are shown (Flux and Surge packs only — puzzles 61–120), Google AdMob processes the following on its own servers: IP address, coarse (city-level) location, device model, iOS version, and ad-interaction events. Domains involved: `googlesyndication.com`, `doubleclick.net`, `googleadservices.com`, `google-analytics.com`. See Google's Privacy & Terms: https://policies.google.com/privacy.
+**(c) AdMob third-party data.** When ads are shown (Ember, Flux, and Surge packs — puzzles 51–200; the Spark pack, Zen Mode, and Daily Puzzle are always ad-free), Google AdMob processes the following on its own servers: IP address, coarse (city-level) location, device model, iOS version, and ad-interaction events. Domains involved: `googlesyndication.com`, `doubleclick.net`, `googleadservices.com`, `google-analytics.com`. See Google's Privacy & Terms: https://policies.google.com/privacy.
 
 **(d) StoreKit transaction data.** When you purchase Remove-Ads ($4.99, one-time), Apple's StoreKit handles the entire payment flow. We receive **only** an entitlement signal (purchased / not purchased / refunded). We never see your card, Apple ID, or billing address.
 
@@ -118,9 +118,9 @@ Gizliliğinize saygı duyuyoruz ve Glyra'u oyunu çalıştırmak için gereken m
 
 Bu veriler yalnızca cihazınızda yer alır ve uygulamayı sildiğinizde silinir.
 
-**(b) Reklam Tanımlayıcısı (IDFA) — yalnızca izninizle.** Bulmaca 11'i tamamladıktan sonra iOS, Apple'ın Uygulama İzleme Şeffaflığı (ATT) iznini gösterir. Yalnızca **İzin Ver** seçeneğine dokunduğunuzda reklam ortağımız Google AdMob, kişiselleştirilmiş reklam sunmak, sıklık sınırlaması uygulamak ve dolandırıcılık tespiti için IDFA'nızı kullanabilir. **Uygulamadan İzleme İzni İstememesini İste** seçeneğine dokunursanız, AdMob bunun yerine kişiselleştirilmemiş bağlamsal reklamlar sunar.
+**(b) Reklam Tanımlayıcısı (IDFA) — yalnızca izninizle.** Bulmaca 50'yi tamamladıktan sonra (Ember paketine girerken, reklamların ilk gösterilebileceği andan hemen önce) iOS, Apple'ın Uygulama İzleme Şeffaflığı (ATT) iznini gösterir. Yalnızca **İzin Ver** seçeneğine dokunduğunuzda reklam ortağımız Google AdMob, kişiselleştirilmiş reklam sunmak, sıklık sınırlaması uygulamak ve dolandırıcılık tespiti için IDFA'nızı kullanabilir. **Uygulamadan İzleme İzni İstememesini İste** seçeneğine dokunursanız, AdMob bunun yerine kişiselleştirilmemiş bağlamsal reklamlar sunar.
 
-**(c) AdMob üçüncü taraf verileri.** Reklamlar gösterildiğinde (yalnızca Flux ve Surge paketleri — bulmaca 61–120) Google AdMob, kendi sunucularında şu verileri işler: IP adresi, kaba (şehir düzeyinde) konum, cihaz modeli, iOS sürümü ve reklam etkileşim olayları. İlgili alan adları: `googlesyndication.com`, `doubleclick.net`, `googleadservices.com`, `google-analytics.com`. Google'ın Gizlilik ve Şartlar sayfası: https://policies.google.com/privacy.
+**(c) AdMob üçüncü taraf verileri.** Reklamlar gösterildiğinde (Ember, Flux ve Surge paketleri — bulmaca 51–200; Spark paketi, Zen Modu ve Günlük Bulmaca her zaman reklamsızdır) Google AdMob, kendi sunucularında şu verileri işler: IP adresi, kaba (şehir düzeyinde) konum, cihaz modeli, iOS sürümü ve reklam etkileşim olayları. İlgili alan adları: `googlesyndication.com`, `doubleclick.net`, `googleadservices.com`, `google-analytics.com`. Google'ın Gizlilik ve Şartlar sayfası: https://policies.google.com/privacy.
 
 **(d) StoreKit işlem verisi.** Reklamları Kaldır ($4.99, tek seferlik) satın aldığınızda tüm ödeme akışını Apple StoreKit yürütür. Biz **yalnızca** bir yetki sinyali alırız (satın alındı / alınmadı / iade edildi). Kart bilginizi, Apple ID'nizi veya fatura adresinizi asla görmeyiz.
 
